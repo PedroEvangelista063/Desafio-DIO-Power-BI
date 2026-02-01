@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "36f4012d2aaba31067a0",
+  "position": {
+    "x": 9.9777282850779514,
+    "y": 12.828507795100224,
+    "z": 0,
+    "height": 706.99331848552345,
+    "width": 1270.022271714922,
+    "tabOrder": 20002
+  },
+  "visualGroup": {
+    "displayName": "Formas e logo",
+    "groupMode": "ScaleMode"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "979ed24b273bed55da55",
+  "position": {
+    "x": 83.866809881847487,
+    "y": 97.615467239527391,
+    "z": 13000,
+    "height": 67.368421052631589,
+    "width": 472.95381310418907,
+    "tabOrder": 13000
+  },
+  "visualGroup": {
+    "displayName": "Sales report",
+    "groupMode": "ScaleMode"
+  }
+}

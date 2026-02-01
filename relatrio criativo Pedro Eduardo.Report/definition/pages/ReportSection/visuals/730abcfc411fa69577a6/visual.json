@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "730abcfc411fa69577a6",
+  "position": {
+    "x": 95.333333333333329,
+    "y": 474.66666666666669,
+    "z": 8000,
+    "height": 234.66666666666669,
+    "width": 382.12698412698415,
+    "tabOrder": 20002
+  },
+  "visualGroup": {
+    "displayName": "INDICADOR DE VENDAS",
+    "groupMode": "ScaleMode"
+  }
+}

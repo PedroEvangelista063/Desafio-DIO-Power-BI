@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "ebe0c6fd4663a572861b",
+  "position": {
+    "x": 873.76391982182633,
+    "y": 474.64649084842563,
+    "z": 7000,
+    "height": 235.35350915157443,
+    "width": 382.23608017817367,
+    "tabOrder": 20002
+  },
+  "visualGroup": {
+    "displayName": "INDICADOR DE MAP",
+    "groupMode": "ScaleMode"
+  }
+}

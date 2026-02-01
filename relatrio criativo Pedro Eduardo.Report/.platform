@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "relatrio criativo Pedro Eduardo"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4b68faa0-adfc-4aed-b602-14144922f05d"
+  }
+}
